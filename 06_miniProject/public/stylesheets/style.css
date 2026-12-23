@@ -1,0 +1,10 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-style: italic;
+  background-color: black;
+  color: wheat;
+  width: 100%;
+  height: 100%;
+}
