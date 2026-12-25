@@ -19,10 +19,10 @@
             <div class="w-full h-52 rounded-lg bg-zinc-600 overflow-hidden">
               <img class="w-full h-full object-cover object-top" src="<%=user.image%>" alt="">
             </div>
-            <h3 class="text-xl mt-3 tracking-tighter"><%=user.name%></h3>
-            <h5 class="text-zinc-500"><%=user.email%></h5>
+            <h3 class="text-xl mt-3 tracking-tighter"><%= user.name%></h3>
+            <h5 class="text-zinc-500"><%= user.email%></h5>
             <div class="flex gap-20 mt-6">
-              <a class="text-zinc-600 " href="">Edit User</a>
+              <a class="text-zinc-600 " href="/edit/<%=user._id%>">Edit User</a>
               <a class="text-red-500" href="/delete/<%=user._id%>">Delete User</a>
             </div>
           </div>
